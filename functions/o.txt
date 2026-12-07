@@ -1,0 +1,3 @@
+[05-11-26 23:22:06] App start
+[05-11-26 23:22:06] processed email:{'username': 'ashish', 'domain': 'gmail.com'}
+[05-11-26 23:22:06] app stopped

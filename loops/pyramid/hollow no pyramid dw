@@ -1,0 +1,19 @@
+# HOLLOW PYRAMID PYRAMID OF NUMBERS
+
+n=5
+a=0
+for i in range(n,0,-1):
+    for k in range(0,a):
+        print(" ",end="")
+    for j in range(0,n-a):
+        if j==0 or j==n-a-1 or i==n :
+            print(i,end=" ")
+        else:
+            print(" ",end=" ")
+    print()
+    a+=1
+# 5 5 5 5 5 
+#  4     4 
+#   3   3 
+#    2 2 
+#     1 

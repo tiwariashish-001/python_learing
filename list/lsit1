@@ -1,0 +1,9 @@
+user={"id":1,"name":"john","age": 30, "city" : "berlin"}
+
+user_str={
+    k:v.upper()
+    for k,v in user.items()
+    if isinstance(v,str) 
+
+}
+print(user_str)

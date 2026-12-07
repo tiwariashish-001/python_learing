@@ -1,0 +1,15 @@
+n=5 
+a=0
+for i in range(n,0,-1):
+    for k in range(0,n-i):# n-i can be a
+        print(" ",end="")
+    for j in range(0,n-a):
+        print(i,end=" ")
+        
+    print()
+    a+=1
+# 5 5 5 5 5 
+#  4 4 4 4 
+#   3 3 3 
+#    2 2 
+#     1 
